@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://localhost:5000/api', // change to deployed backend URL later
+  baseURL: 'https://newproject09.onrender.com', // change to deployed backend URL later
 });
 
 export default api;
